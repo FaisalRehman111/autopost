@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "tiktok-downloader-approvals-v1",
-  "updated_at": "2026-06-20T10:36:53.611390Z",
+  "updated_at": "2026-10-14T04:36:11.462903Z",
   "licenses": [
     {
       "id": 1,
@@ -58,6 +58,20 @@
       "max_devices": 1,
       "status": "active",
       "created_at": "2026-06-20T10:36:53.610547Z"
+    },
+    {
+      "id": 5,
+      "key_plain": "X88XG-A6WQC-3LURU-6OT5K-JKDWK",
+      "key_hash": "8589c01aac021823408ff0de4a9b35b149c2597995b62634657cd22f4032262d",
+      "fingerprint_hash": "c6f3514e38dc765f0d27bcbebdaa5e7c229d5526dc52f86dc1ae2d314451e608",
+      "label": "",
+      "user_name": "",
+      "user_email": "",
+      "activation_date": "2026-10-14",
+      "expiry": "2026-11-14",
+      "max_devices": 1,
+      "status": "active",
+      "created_at": "2026-10-14T04:36:11.461747Z"
     }
   ]
 }
