@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "auto-poster-pro-approvals-v1",
-  "updated_at": "2026-12-15T16:50:36.313399Z",
+  "updated_at": "2026-12-16T02:03:11.323631Z",
   "licenses": [
     {
       "id": 1,
@@ -222,6 +222,21 @@
       "status": "active",
       "plan": "unlimited",
       "created_at": "2026-12-15T16:50:36.312554Z"
+    },
+    {
+      "id": 18,
+      "key_plain": "QT1U0-D74UR-K2MTJ-8BH5H-34NV9",
+      "key_hash": "ebe3c4b29456aea59e331b4621687c1a282a323e9078be70f5bebe39abdaa372",
+      "fingerprint_hash": "979cad9f09b52e01192d5c73691e69e036e8b3c23608dd984954cd0b4b0ee367",
+      "label": "",
+      "user_name": "fsddd",
+      "user_email": "",
+      "activation_date": "2026-12-16",
+      "expiry": null,
+      "max_devices": 1,
+      "status": "active",
+      "plan": "unlimited",
+      "created_at": "2026-12-16T02:03:11.323241Z"
     }
   ]
 }
