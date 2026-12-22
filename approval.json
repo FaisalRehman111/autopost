@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "auto-poster-pro-approvals-v1",
-  "updated_at": "2026-12-16T02:03:11.323631Z",
+  "updated_at": "2026-12-22T05:36:32.061471Z",
   "licenses": [
     {
       "id": 1,
@@ -237,6 +237,21 @@
       "status": "active",
       "plan": "unlimited",
       "created_at": "2026-12-16T02:03:11.323241Z"
+    },
+    {
+      "id": 19,
+      "key_plain": "BT45Z-4E3CQ-8RJ3U-L01PX-PAUHK",
+      "key_hash": "9a0d17b4e43c49f6ccc4d9381612f6fff7977d62e2f483402c425fa5883a0a25",
+      "fingerprint_hash": "71fbb881c6bbb8576a61c0905edeb88dba265da0f9141119fe90b54e1c753ad2",
+      "label": "",
+      "user_name": "happy ahmad",
+      "user_email": "",
+      "activation_date": "2026-12-22",
+      "expiry": "2027-01-22",
+      "max_devices": 1,
+      "status": "active",
+      "plan": "starter",
+      "created_at": "2026-12-22T05:36:32.060297Z"
     }
   ]
 }
